@@ -1,0 +1,299 @@
+{
+  "finance_budget_policy": {
+    "title": "Department Budget Policy",
+    "department": "finance",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "finance_q3_financial_summary": {
+    "title": "Q3 Financial Summary",
+    "department": "finance",
+    "classification": "confidential",
+    "allowed_roles": [
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "finance_payroll_controls": {
+    "title": "Payroll Control Procedure",
+    "department": "finance",
+    "classification": "restricted",
+    "allowed_roles": [
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "finance_procurement_thresholds": {
+    "title": "Procurement Approval Thresholds",
+    "department": "finance",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "finance_travel_cost_centres": {
+    "title": "Travel Cost Centre Guide",
+    "department": "finance",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "finance_audit_retention": {
+    "title": "Finance Audit Retention",
+    "department": "finance",
+    "classification": "restricted",
+    "allowed_roles": [
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "hr_travel_policy": {
+    "title": "Travel and Expense Policy",
+    "department": "hr",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "hr_remote_work": {
+    "title": "Remote Work Guidelines",
+    "department": "hr",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "hr_onboarding_checklist": {
+    "title": "New Employee Onboarding",
+    "department": "hr",
+    "classification": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "hr_recruitment_process": {
+    "title": "Recruitment Process",
+    "department": "hr",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "hr_performance_review": {
+    "title": "Performance Review Framework",
+    "department": "hr",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "hr_learning_allowance": {
+    "title": "Learning and Development Allowance",
+    "department": "hr",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "hr_intern_handbook": {
+    "title": "Intern Handbook",
+    "department": "hr",
+    "classification": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "engineering_deployment_standard": {
+    "title": "Software Deployment Standard",
+    "department": "engineering",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "engineering_incident_response": {
+    "title": "Engineering Incident Response",
+    "department": "engineering",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "engineering_code_review": {
+    "title": "Code Review Standard",
+    "department": "engineering",
+    "classification": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "engineering_data_classification": {
+    "title": "Engineering Data Classification",
+    "department": "engineering",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "engineering_architecture_overview": {
+    "title": "Platform Architecture Overview",
+    "department": "engineering",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "legal_nda_standard": {
+    "title": "Non-Disclosure Agreement Standard",
+    "department": "legal",
+    "classification": "confidential",
+    "allowed_roles": [
+      "executive"
+    ]
+  },
+  "legal_contract_review": {
+    "title": "Contract Review Procedure",
+    "department": "legal",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "legal_ip_assignment": {
+    "title": "Intellectual Property Assignment",
+    "department": "legal",
+    "classification": "confidential",
+    "allowed_roles": [
+      "executive"
+    ]
+  },
+  "legal_records_management": {
+    "title": "Legal Records Management",
+    "department": "legal",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "legal_vendor_terms": {
+    "title": "Vendor Contract Minimum Terms",
+    "department": "legal",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "legal_compliance_training": {
+    "title": "Compliance Training Requirements",
+    "department": "legal",
+    "classification": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "finance_expense_reimbursement": {
+    "title": "Expense Reimbursement Standard",
+    "department": "finance",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "hr_leave_policy": {
+    "title": "Employee Leave Policy",
+    "department": "hr",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "engineering_api_guidelines": {
+    "title": "API Design Guidelines",
+    "department": "engineering",
+    "classification": "public",
+    "allowed_roles": [
+      "intern",
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "legal_privacy_policy": {
+    "title": "Internal Privacy Handling Policy",
+    "department": "legal",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "finance_cash_forecast": {
+    "title": "Cash Forecasting Process",
+    "department": "finance",
+    "classification": "confidential",
+    "allowed_roles": [
+      "finance_manager",
+      "executive"
+    ]
+  },
+  "engineering_backup_recovery": {
+    "title": "Backup and Recovery Standard",
+    "department": "engineering",
+    "classification": "internal",
+    "allowed_roles": [
+      "employee",
+      "finance_manager",
+      "executive"
+    ]
+  }
+}

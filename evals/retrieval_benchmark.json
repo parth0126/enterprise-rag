@@ -1,0 +1,78 @@
+
+{
+  "queries": [
+    {
+      "id": "Q1",
+      "query": "employee travel and expense reimbursement policy",
+      "role": "employee",
+      "relevant_doc_ids": [
+        "hr_travel_policy",
+        "finance_expense_reimbursement",
+        "finance_travel_cost_centres"
+      ]
+    },
+    {
+      "id": "Q2",
+      "query": "how should engineering teams handle incidents",
+      "role": "employee",
+      "relevant_doc_ids": [
+        "engineering_incident_response"
+      ]
+    },
+    {
+      "id": "Q3",
+      "query": "employee onboarding and joining process",
+      "role": "intern",
+      "relevant_doc_ids": [
+        "hr_onboarding_checklist",
+        "hr_intern_handbook"
+      ]
+    },
+    {
+      "id": "Q4",
+      "query": "financial forecasting and cash flow",
+      "role": "finance_manager",
+      "relevant_doc_ids": [
+        "finance_cash_forecast",
+        "finance_q3_financial_summary"
+      ]
+    },
+    {
+      "id": "Q5",
+      "query": "software API design conventions",
+      "role": "employee",
+      "relevant_doc_ids": [
+        "engineering_api_guidelines",
+        "engineering_architecture_overview"
+      ]
+    },
+    {
+      "id": "Q6",
+      "query": "legal contract terms and vendor agreements",
+      "role": "executive",
+      "relevant_doc_ids": [
+        "legal_vendor_terms",
+        "legal_contract_review",
+        "legal_nda_standard"
+      ]
+    },
+    {
+      "id": "Q7",
+      "query": "payroll controls and salary processing",
+      "role": "finance_manager",
+      "relevant_doc_ids": [
+        "finance_payroll_controls",
+        "finance_audit_retention"
+      ]
+    },
+    {
+      "id": "Q8",
+      "query": "employee leave and absence rules",
+      "role": "employee",
+      "relevant_doc_ids": [
+        "hr_leave_policy",
+        "hr_remote_work"
+      ]
+    }
+  ]
+}

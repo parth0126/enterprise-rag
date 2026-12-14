@@ -1,0 +1,6 @@
+PLATFORM ARCHITECTURE OVERVIEW
+
+The internal platform uses a web frontend, stateless application services, a relational database and an asynchronous message queue.
+Services communicate over authenticated internal APIs.
+Centralized logging and metrics support operational monitoring.
+Infrastructure changes are reviewed through version-controlled deployment plans.

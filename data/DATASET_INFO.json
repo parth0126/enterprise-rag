@@ -1,0 +1,12 @@
+{
+  "company": "Nexora Technologies Pvt. Ltd. (fictional)",
+  "document_count": 30,
+  "departments": {
+    "finance": 8,
+    "hr": 8,
+    "engineering": 7,
+    "legal": 7
+  },
+  "formats": "Markdown, TXT, DOCX and PDF",
+  "notice": "All company names, policies and financial values are synthetic training data."
+}

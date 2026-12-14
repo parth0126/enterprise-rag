@@ -1,0 +1,7 @@
+PAYROLL CONTROL PROCEDURE
+
+Payroll changes require a documented request and independent approval.
+The payroll preparer must not approve their own changes.
+Bank account changes require identity verification and a second-person review.
+Payroll export files must be stored in the restricted payroll directory.
+Monthly reconciliation is completed by Finance before payroll is closed.

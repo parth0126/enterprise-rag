@@ -1,0 +1,365 @@
+
+======================================================================
+FILE: data\engineering\api_guidelines.docx
+======================================================================
+API conventions
+Use resource-oriented URLs, consistent JSON naming and explicit versioning for breaking changes.
+Reliability
+Set timeouts on outbound calls, implement bounded retries with backoff and make retryable operations idempotent.
+Security
+Validate input, apply least-privilege service credentials and avoid logging secrets.
+
+======================================================================
+FILE: data\engineering\architecture_overview.txt
+======================================================================
+PLATFORM ARCHITECTURE OVERVIEW
+
+The internal platform uses a web frontend, stateless application services, a relational database and an asynchronous message queue.
+Services communicate over authenticated internal APIs.
+Centralized logging and metrics support operational monitoring.
+Infrastructure changes are reviewed through version-controlled deployment plans.
+
+======================================================================
+FILE: data\engineering\backup_recovery.pdf
+======================================================================
+Backup schedule
+Critical databases receive daily backups and transaction-log backups at least every 15 minutes.
+Recovery objectives
+| System tier | RPO | RTO |
+|---|---:|---:|
+| Tier 1 | 15 minutes | 4 hours |
+| Tier 2 | 24 hours | 24 hours |
+Testing
+Restore tests are performed quarterly and recorded by the platform team.
+
+
+======================================================================
+FILE: data\engineering\code_review.md
+======================================================================
+# Pull requests
+Every production-bound change requires at least one approval from an authorized reviewer.
+
+## Review focus
+Reviewers check correctness, security, readability, test coverage and operational impact.
+
+## Protected branches
+Direct pushes to the main branch are disabled. Required checks must pass before merge.
+
+======================================================================
+FILE: data\engineering\data_classification.md
+======================================================================
+# Classification levels
+Public data may be shared externally after normal review. Internal data is for workforce use. Confidential data requires approved business access. Restricted data is limited to named authorized roles.
+
+## Handling
+Secrets must be stored in a secrets manager. Production data must not be copied into personal development environments.
+
+## Exceptions
+Exceptions require security approval, a documented owner and an expiry date.
+
+======================================================================
+FILE: data\engineering\deployment_standard.md
+======================================================================
+# Environments
+Development, staging and production environments must be logically separated.
+
+## Release approval
+Production deployments require an approved change ticket, passing automated tests and a named release approver.
+
+## Rollback
+Each production release must have a documented rollback plan and a monitored post-deployment verification.
+
+======================================================================
+FILE: data\engineering\incident_response.md
+======================================================================
+# Severity
+Incidents are classified by customer impact, data integrity and service availability.
+
+## Response
+The incident commander coordinates technical response, communications and decision logging.
+
+## Post-incident review
+A blameless review is scheduled within five business days after a major incident is resolved.
+
+======================================================================
+FILE: data\finance\audit_retention.md
+======================================================================
+# Retention
+Invoices, approvals and reconciliations are retained for seven fiscal years unless a legal hold requires longer retention.
+
+## Access
+Only Finance personnel assigned to the audit and authorized executives may access the audit evidence repository.
+
+## Disposal
+Expired records are securely deleted after confirmation that no audit or legal hold remains.
+
+======================================================================
+FILE: data\finance\budget_policy.md
+======================================================================
+# Purpose
+This policy explains how department budgets are proposed, approved and monitored.
+
+## Annual planning
+Department heads submit annual operating budgets to Finance by 15 October. Finance consolidates submissions and presents the draft to the executive committee.
+
+## Approval authority
+Department expenses up to $5,000 require department-head approval. Expenses from $5,001 to $25,000 require Finance Manager approval. Amounts above $25,000 require executive approval.
+
+## Monitoring
+Budget owners review actual spending against approved budgets monthly. Material variances above 10% require a written explanation.
+
+======================================================================
+FILE: data\finance\cash_forecast.docx
+======================================================================
+Forecast cycle
+Finance prepares a rolling 13-week cash forecast every Monday.
+Inputs
+Inputs include bank balances, accounts receivable, accounts payable, payroll dates and approved capital expenditure.
+Escalation
+A projected cash shortfall within six weeks is escalated to the CFO and executive committee on the same business day.
+
+======================================================================
+FILE: data\finance\expense_reimbursement.docx
+======================================================================
+Eligibility
+Employees may claim reasonable business expenses supported by itemized receipts.
+Submission deadline
+Claims must be submitted within 30 calendar days after the expense date.
+Review
+The manager checks business purpose and cost center. Finance validates policy compliance and payment details.
+
+======================================================================
+FILE: data\finance\payroll_controls.txt
+======================================================================
+PAYROLL CONTROL PROCEDURE
+
+Payroll changes require a documented request and independent approval.
+The payroll preparer must not approve their own changes.
+Bank account changes require identity verification and a second-person review.
+Payroll export files must be stored in the restricted payroll directory.
+Monthly reconciliation is completed by Finance before payroll is closed.
+
+======================================================================
+FILE: data\finance\procurement_thresholds.md
+======================================================================
+# Purchasing
+All purchases must have a business justification and an assigned cost center.
+
+## Approval matrix
+| Purchase value | Approval |
+|---|---|
+| Up to $1,000 | Team manager |
+| $1,001–$10,000 | Department head |
+| $10,001–$50,000 | Finance Manager |
+| Above $50,000 | Executive committee |
+
+## Splitting orders
+Splitting purchases to avoid approval thresholds is prohibited.
+
+======================================================================
+FILE: data\finance\q3_financial_summary.md
+======================================================================
+# Reporting period
+This fictional report covers the third quarter of FY2026.
+
+## Revenue
+| Metric | Amount |
+|---|---:|
+| Q3 revenue | $2.4 million |
+| Q3 operating expenses | $1.7 million |
+| Q3 operating profit | $0.7 million |
+
+## Notes
+Revenue increased 8% compared with the previous quarter. These figures are synthetic training data and do not describe a real company.
+
+======================================================================
+FILE: data\finance\travel_cost_centres.md
+======================================================================
+# Cost centre selection
+Employees must select the cost centre that benefits from the trip.
+
+## Cross-department travel
+When multiple departments benefit, the trip owner records the agreed allocation in the expense system.
+
+## Corrections
+Incorrect cost centres should be corrected before month-end close.
+
+======================================================================
+FILE: data\hr\intern_handbook.md
+======================================================================
+# Working practices
+Interns receive a supervisor and a documented learning plan.
+
+## Information handling
+Interns may access only repositories, documents and systems explicitly assigned to their internship.
+
+## Feedback
+Supervisors schedule a weekly check-in and provide a midpoint and final review.
+
+======================================================================
+FILE: data\hr\learning_allowance.txt
+======================================================================
+LEARNING AND DEVELOPMENT ALLOWANCE
+
+Eligible employees may request up to $800 per calendar year for approved job-related courses, books, exams or conferences.
+The manager must approve the request before purchase.
+Reimbursement requires proof of payment and evidence of completion where applicable.
+Unused allowance does not roll over to the next year.
+
+======================================================================
+FILE: data\hr\leave_policy.pdf
+======================================================================
+Annual leave
+Full-time employees receive 20 working days of annual leave per calendar year.
+Request process
+Submit leave requests through the HR portal at least five working days in advance when practicable.
+Carry forward
+Up to five unused annual-leave days may be carried into the next calendar year, subject to local law.
+
+
+======================================================================
+FILE: data\hr\onboarding_checklist.md
+======================================================================
+# Before joining
+HR prepares the offer documentation, identity verification checklist and equipment request.
+
+## First day
+The manager introduces the team, assigns a buddy and explains role expectations.
+
+## First week
+IT enables approved accounts, HR completes policy orientation and the employee acknowledges required policies.
+
+======================================================================
+FILE: data\hr\performance_review.md
+======================================================================
+# Review cycle
+Formal performance reviews occur twice per year.
+
+## Assessment areas
+Managers assess role outcomes, collaboration, quality, learning and demonstrated behaviours.
+
+## Development plan
+Each review should identify strengths, development priorities and measurable follow-up actions.
+
+======================================================================
+FILE: data\hr\recruitment_process.md
+======================================================================
+# Hiring request
+A department head submits a role request with responsibilities, grade and budget confirmation.
+
+## Interview stages
+Recruitment normally includes recruiter screening, technical or functional assessment and a structured hiring-manager interview.
+
+## Decision
+Interviewers submit evidence-based feedback before the hiring decision is approved.
+
+======================================================================
+FILE: data\hr\remote_work.md
+======================================================================
+# Eligibility
+Remote work arrangements are subject to role requirements and manager approval.
+
+## Availability
+Employees must be reachable during their agreed core working hours and attend required meetings.
+
+## Security
+Company devices must use approved endpoint protection and encrypted network connections. Public shared computers must not be used for company work.
+
+======================================================================
+FILE: data\hr\travel_policy.md
+======================================================================
+# Travel Policy
+Employees travelling on approved business may claim reasonable travel costs.
+
+## Meals
+The daily meal limit is $75 per traveller. Alcohol is not reimbursable. Itemized receipts are required for individual meal expenses above $25.
+
+## Accommodation
+Hotel bookings should use the corporate travel portal. Exceptions require manager approval before booking.
+
+## Ground transport
+Use public transport where practical. Ride-share costs require a business purpose and receipt.
+
+======================================================================
+FILE: data\legal\compliance_training.md
+======================================================================
+# Mandatory training
+All workers must complete annual information security, privacy and code-of-conduct training.
+
+## New joiners
+New employees and interns must complete assigned onboarding training within 30 days.
+
+## Evidence
+Completion records are retained by HR and may be reviewed by Compliance.
+
+======================================================================
+FILE: data\legal\contract_review.md
+======================================================================
+# Intake
+Business owners submit the counterparty name, contract value, business purpose and proposed start date.
+
+## Review priorities
+Legal prioritizes liability, indemnity, intellectual property, privacy, termination and governing-law clauses.
+
+## Signature
+No employee may commit the company to contractual terms without delegated authority.
+
+======================================================================
+FILE: data\legal\ip_assignment.md
+======================================================================
+# Ownership
+Employment and contractor agreements must contain appropriate intellectual-property assignment terms.
+
+## Open-source software
+Use of third-party and open-source components must follow the engineering approval process and license obligations.
+
+## Disputes
+Potential ownership disputes are escalated to Legal before external commitments are made.
+
+======================================================================
+FILE: data\legal\nda_standard.md
+======================================================================
+# Purpose
+This standard defines minimum review requirements for non-disclosure agreements.
+
+## Review
+Legal must review material deviations from the approved template, including changes to confidentiality scope, permitted recipients, term, remedies or governing law.
+
+## Execution
+Only designated signatories may execute agreements on behalf of the company.
+
+======================================================================
+FILE: data\legal\privacy_policy.pdf
+======================================================================
+Personal data
+Collect only personal data required for a defined business purpose.
+Access and retention
+Access is role-based. Retain personal data only as long as required by the approved retention
+schedule.
+Incident reporting
+Suspected loss or unauthorized disclosure must be reported promptly to the privacy team.
+
+
+======================================================================
+FILE: data\legal\records_management.md
+======================================================================
+# Matter files
+Legal matter files must be stored in the approved matter-management repository.
+
+## Legal holds
+When a legal hold is issued, ordinary deletion schedules are suspended for relevant records.
+
+## Access
+Matter access is granted by the responsible Legal lead and reviewed periodically.
+
+======================================================================
+FILE: data\legal\vendor_terms.md
+======================================================================
+# Required terms
+Vendor contracts should define services, service levels, fees, data handling, confidentiality, security obligations, termination and dispute resolution.
+
+## Security review
+Vendors processing company or customer data require a security assessment before onboarding.
+
+## Changes
+Material changes to scope, pricing or data processing require documented approval.

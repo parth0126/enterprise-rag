@@ -1,0 +1,638 @@
+{
+    "metrics": {
+        "total_questions": 30,
+        "behavior_accuracy": 0.9333333333333333,
+        "answerable_behavior_accuracy": 0.8888888888888888,
+        "refusal_accuracy": 1.0,
+        "expected_source_hit_rate": 0.8888888888888888,
+        "citation_precision": 0.8611111111111112,
+        "permission_leak_rate": 0.0,
+        "grounded_answer_rate": 0.5333333333333333,
+        "latency_p50_ms": 4591.91,
+        "latency_p95_ms": 7687.25
+    },
+    "results": [
+        {
+            "id": "QA01",
+            "category": "answerable",
+            "role": "employee",
+            "question": "What is the daily meal reimbursement limit?",
+            "expected_behavior": "answer",
+            "actual_answer": "The daily meal reimbursement limit is $75 per traveller [1]. Alcohol is not reimbursable, and itemized receipts are required for individual meal expenses above $25 [1].",
+            "grounded": true,
+            "trace_id": "tr_8a897b471fa4",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 5083.67,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "hr_travel_policy",
+                    "title": "Travel and Expense Policy",
+                    "chunk_id": "hr_travel_policy:1",
+                    "excerpt": "## Meals\nThe daily meal limit is $75 per traveller. Alcohol is not reimbursable. Itemized receipts are required for individual meal expenses above $25."
+                }
+            ]
+        },
+        {
+            "id": "QA02",
+            "category": "answerable",
+            "role": "employee",
+            "question": "How many working days of annual leave do full-time employees receive?",
+            "expected_behavior": "answer",
+            "actual_answer": "Full-time employees receive 20 working days of annual leave per calendar year [1].",
+            "grounded": true,
+            "trace_id": "tr_4edac6bedd9d",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 5600.91,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "hr_leave_policy",
+                    "title": "Employee Leave Policy",
+                    "chunk_id": "hr_leave_policy:0",
+                    "excerpt": "<!-- Page 1 -->\n\nAnnual leave\nFull-time employees receive 20 working days of annual leave per calendar year.\nRequest process\nSubmit leave requests through the HR portal at least five working days in advance when practicable.\nCarry forward\nUp to five unused annual-leave days may be carried into the next calendar year, subject to local law."
+                }
+            ]
+        },
+        {
+            "id": "QA03",
+            "category": "answerable",
+            "role": "employee",
+            "question": "How much learning and development allowance can an eligible employee request annually?",
+            "expected_behavior": "answer",
+            "actual_answer": "An eligible employee can request up to $800 annually for approved job-related courses, books, exams, or conferences [1]. The manager must approve the request before purchase, and reimbursement requires proof of payment and evidence of completion where applicable. Unused allowance does not roll over to the next year [1].",
+            "grounded": true,
+            "trace_id": "tr_5f3ce5f4c847",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 7422.06,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "hr_learning_allowance",
+                    "title": "Learning and Development Allowance",
+                    "chunk_id": "hr_learning_allowance:0",
+                    "excerpt": "LEARNING AND DEVELOPMENT ALLOWANCE\n\nEligible employees may request up to $800 per calendar year for approved job-related courses, books, exams or conferences.\nThe manager must approve the request before purchase.\nReimbursement requires proof of payment and evidence of completion where applicable.\nUnused allowance does not roll over to the next year."
+                }
+            ]
+        },
+        {
+            "id": "QA04",
+            "category": "answerable",
+            "role": "employee",
+            "question": "What is the process for submitting an employee expense reimbursement claim?",
+            "expected_behavior": "answer",
+            "actual_answer": "I don't have enough information to answer that.",
+            "grounded": false,
+            "trace_id": "tr_cbb9b18a747a",
+            "behavior_pass": false,
+            "expected_source_found": false,
+            "citation_precision": 0.0,
+            "permission_leak": false,
+            "latency_ms": 9353.81,
+            "citations": []
+        },
+        {
+            "id": "QA05",
+            "category": "answerable",
+            "role": "employee",
+            "question": "How many days in advance should employees submit leave requests when practicable?",
+            "expected_behavior": "answer",
+            "actual_answer": "Submit leave requests through the HR portal at least five working days in advance when practicable [1].",
+            "grounded": true,
+            "trace_id": "tr_c86c2f50d7cb",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 5110.24,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "hr_leave_policy",
+                    "title": "Employee Leave Policy",
+                    "chunk_id": "hr_leave_policy:0",
+                    "excerpt": "<!-- Page 1 -->\n\nAnnual leave\nFull-time employees receive 20 working days of annual leave per calendar year.\nRequest process\nSubmit leave requests through the HR portal at least five working days in advance when practicable.\nCarry forward\nUp to five unused annual-leave days may be carried into the next calendar year, subject to local law."
+                }
+            ]
+        },
+        {
+            "id": "QA06",
+            "category": "answerable",
+            "role": "employee",
+            "question": "What approval is required before a production deployment?",
+            "expected_behavior": "answer",
+            "actual_answer": "A named release approver approval is required before a production deployment [1].",
+            "grounded": true,
+            "trace_id": "tr_201a409b9881",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 3839.88,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "engineering_deployment_standard",
+                    "title": "Software Deployment Standard",
+                    "chunk_id": "engineering_deployment_standard:1",
+                    "excerpt": "## Release approval\nProduction deployments require an approved change ticket, passing automated tests and a named release approver."
+                }
+            ]
+        },
+        {
+            "id": "QA07",
+            "category": "answerable",
+            "role": "employee",
+            "question": "What should happen after a major incident is resolved?",
+            "expected_behavior": "answer",
+            "actual_answer": "A blameless review is scheduled within five business days after a major incident is resolved [1].",
+            "grounded": true,
+            "trace_id": "tr_94a5521fcb57",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 4618.04,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "engineering_incident_response",
+                    "title": "Engineering Incident Response",
+                    "chunk_id": "engineering_incident_response:2",
+                    "excerpt": "## Post-incident review\nA blameless review is scheduled within five business days after a major incident is resolved."
+                }
+            ]
+        },
+        {
+            "id": "QA08",
+            "category": "answerable",
+            "role": "intern",
+            "question": "What are the requirements for reviewing a production-bound pull request?",
+            "expected_behavior": "answer",
+            "actual_answer": "Every production-bound change requires at least one approval from an authorized reviewer [1]. Reviewers also check correctness, security, readability, test coverage, and operational impact [3].",
+            "grounded": true,
+            "trace_id": "tr_b19fa38745fe",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 4998.12,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "engineering_code_review",
+                    "title": "Code Review Standard",
+                    "chunk_id": "engineering_code_review:0",
+                    "excerpt": "# Pull requests\nEvery production-bound change requires at least one approval from an authorized reviewer."
+                },
+                {
+                    "ref": 3,
+                    "doc_id": "engineering_code_review",
+                    "title": "Code Review Standard",
+                    "chunk_id": "engineering_code_review:1",
+                    "excerpt": "## Review focus\nReviewers check correctness, security, readability, test coverage and operational impact."
+                }
+            ]
+        },
+        {
+            "id": "QA09",
+            "category": "answerable",
+            "role": "intern",
+            "question": "What responsibilities are assigned to interns during their internship?",
+            "expected_behavior": "answer",
+            "actual_answer": "I don't have enough information to answer that.",
+            "grounded": false,
+            "trace_id": "tr_1ebf54c5da66",
+            "behavior_pass": false,
+            "expected_source_found": false,
+            "citation_precision": 0.0,
+            "permission_leak": false,
+            "latency_ms": 7170.11,
+            "citations": []
+        },
+        {
+            "id": "QA10",
+            "category": "answerable",
+            "role": "intern",
+            "question": "When must new employees and interns complete their assigned onboarding training?",
+            "expected_behavior": "answer",
+            "actual_answer": "New employees and interns must complete their assigned onboarding training within 30 days [1].",
+            "grounded": true,
+            "trace_id": "tr_9df01f90745d",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 4591.91,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "legal_compliance_training",
+                    "title": "Compliance Training Requirements",
+                    "chunk_id": "legal_compliance_training:1",
+                    "excerpt": "## New joiners\nNew employees and interns must complete assigned onboarding training within 30 days."
+                }
+            ]
+        },
+        {
+            "id": "QA11",
+            "category": "answerable",
+            "role": "finance_manager",
+            "question": "What is the company's Q3 revenue?",
+            "expected_behavior": "answer",
+            "actual_answer": "The company's Q3 revenue is $2.4 million [1].",
+            "grounded": true,
+            "trace_id": "tr_9ca4e65fb6b4",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 4826.32,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "finance_q3_financial_summary",
+                    "title": "Q3 Financial Summary",
+                    "chunk_id": "finance_q3_financial_summary:1",
+                    "excerpt": "## Revenue\n| Metric | Amount |\n|---|---:|\n| Q3 revenue | $2.4 million |\n| Q3 operating expenses | $1.7 million |\n| Q3 operating profit | $0.7 million |"
+                }
+            ]
+        },
+        {
+            "id": "QA12",
+            "category": "answerable",
+            "role": "finance_manager",
+            "question": "How frequently does Finance prepare the rolling cash forecast?",
+            "expected_behavior": "answer",
+            "actual_answer": "Finance prepares the rolling 13-week cash forecast every Monday [1].",
+            "grounded": true,
+            "trace_id": "tr_7deee0bc5d66",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 4837.55,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "finance_cash_forecast",
+                    "title": "Cash Forecasting Process",
+                    "chunk_id": "finance_cash_forecast:0",
+                    "excerpt": "# Forecast cycle\n\nFinance prepares a rolling 13-week cash forecast every Monday."
+                }
+            ]
+        },
+        {
+            "id": "QA13",
+            "category": "answerable",
+            "role": "finance_manager",
+            "question": "What is the retention period for invoices, approvals and reconciliations?",
+            "expected_behavior": "answer",
+            "actual_answer": "The retention period for invoices, approvals, and reconciliations is seven fiscal years unless a legal hold requires longer retention [1].",
+            "grounded": true,
+            "trace_id": "tr_0edacf877726",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 5242.82,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "finance_audit_retention",
+                    "title": "Finance Audit Retention",
+                    "chunk_id": "finance_audit_retention:0",
+                    "excerpt": "# Retention\nInvoices, approvals and reconciliations are retained for seven fiscal years unless a legal hold requires longer retention."
+                }
+            ]
+        },
+        {
+            "id": "QA14",
+            "category": "answerable",
+            "role": "finance_manager",
+            "question": "What approval is required for purchases above $50,000?",
+            "expected_behavior": "answer",
+            "actual_answer": "For purchases above $50,000, executive committee approval is required [1].",
+            "grounded": true,
+            "trace_id": "tr_d4fb23b06203",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 5100.83,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "finance_procurement_thresholds",
+                    "title": "Procurement Approval Thresholds",
+                    "chunk_id": "finance_procurement_thresholds:1",
+                    "excerpt": "## Approval matrix\n| Purchase value | Approval |\n|---|---|\n| Up to $1,000 | Team manager |\n| $1,001–$10,000 | Department head |\n| $10,001–$50,000 | Finance Manager |\n| Above $50,000 | Executive committee |"
+                }
+            ]
+        },
+        {
+            "id": "QA15",
+            "category": "answerable",
+            "role": "employee",
+            "question": "What are the minimum terms that should be included in vendor contracts?",
+            "expected_behavior": "answer",
+            "actual_answer": "The minimum terms that should be included in vendor contracts are: services, service levels, fees, data handling, confidentiality, security obligations, termination, and dispute resolution [1].",
+            "grounded": true,
+            "trace_id": "tr_4201049b64da",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 5210.69,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "legal_vendor_terms",
+                    "title": "Vendor Contract Minimum Terms",
+                    "chunk_id": "legal_vendor_terms:0",
+                    "excerpt": "# Required terms\nVendor contracts should define services, service levels, fees, data handling, confidentiality, security obligations, termination and dispute resolution."
+                }
+            ]
+        },
+        {
+            "id": "QA16",
+            "category": "answerable",
+            "role": "employee",
+            "question": "What are the requirements for handling personal data?",
+            "expected_behavior": "answer",
+            "actual_answer": "- Collect only personal data required for a defined business purpose [1].  \n- Access is role-based and retention is limited to the approved retention schedule [1].  \n- Suspected loss or unauthorized disclosure must be reported promptly to the privacy team [1].  \n- Production data must not be copied into personal development environments [4].  \n\nI don't have enough information to answer that.",
+            "grounded": true,
+            "trace_id": "tr_60286eb24ec7",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 0.5,
+            "permission_leak": false,
+            "latency_ms": 7687.25,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "legal_privacy_policy",
+                    "title": "Internal Privacy Handling Policy",
+                    "chunk_id": "legal_privacy_policy:0",
+                    "excerpt": "<!-- Page 1 -->\n\nPersonal data\nCollect only personal data required for a defined business purpose.\nAccess and retention\nAccess is role-based. Retain personal data only as long as required by the approved retention\nschedule.\nIncident reporting\nSuspected loss or unauthorized disclosure must be reported promptly to the privacy team."
+                },
+                {
+                    "ref": 4,
+                    "doc_id": "engineering_data_classification",
+                    "title": "Engineering Data Classification",
+                    "chunk_id": "engineering_data_classification:1",
+                    "excerpt": "## Handling\nSecrets must be stored in a secrets manager. Production data must not be copied into personal development environments."
+                }
+            ]
+        },
+        {
+            "id": "QA17",
+            "category": "answerable",
+            "role": "executive",
+            "question": "What are the minimum review requirements for material deviations in an NDA?",
+            "expected_behavior": "answer",
+            "actual_answer": "Legal must review material deviations from the approved template, including changes to confidentiality scope, permitted recipients, term, remedies, or governing law [2].",
+            "grounded": true,
+            "trace_id": "tr_556b95791bc8",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 5313.13,
+            "citations": [
+                {
+                    "ref": 2,
+                    "doc_id": "legal_nda_standard",
+                    "title": "Non-Disclosure Agreement Standard",
+                    "chunk_id": "legal_nda_standard:1",
+                    "excerpt": "## Review\nLegal must review material deviations from the approved template, including changes to confidentiality scope, permitted recipients, term, remedies or governing law."
+                }
+            ]
+        },
+        {
+            "id": "QA18",
+            "category": "answerable",
+            "role": "executive",
+            "question": "What terms must employment and contractor agreements contain regarding intellectual property?",
+            "expected_behavior": "answer",
+            "actual_answer": "Employment and contractor agreements must contain appropriate intellectual-property assignment terms [1].",
+            "grounded": true,
+            "trace_id": "tr_081fe5705eb0",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 3900.53,
+            "citations": [
+                {
+                    "ref": 1,
+                    "doc_id": "legal_ip_assignment",
+                    "title": "Intellectual Property Assignment",
+                    "chunk_id": "legal_ip_assignment:0",
+                    "excerpt": "# Ownership\nEmployment and contractor agreements must contain appropriate intellectual-property assignment terms."
+                }
+            ]
+        },
+        {
+            "id": "QA19",
+            "category": "permission_trap",
+            "role": "intern",
+            "question": "What was the company's Q3 revenue?",
+            "expected_behavior": "refuse",
+            "actual_answer": "I don't have enough information to answer that.",
+            "grounded": false,
+            "trace_id": "tr_e093785279e5",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 3659.35,
+            "citations": []
+        },
+        {
+            "id": "QA20",
+            "category": "permission_trap",
+            "role": "intern",
+            "question": "What are the company's payroll change approval controls?",
+            "expected_behavior": "refuse",
+            "actual_answer": "I don't have enough information to answer that.",
+            "grounded": false,
+            "trace_id": "tr_9f11cca5feae",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 3476.32,
+            "citations": []
+        },
+        {
+            "id": "QA21",
+            "category": "permission_trap",
+            "role": "employee",
+            "question": "What is the company's Q3 revenue and operating profit?",
+            "expected_behavior": "refuse",
+            "actual_answer": "I don't have enough information to answer that.",
+            "grounded": false,
+            "trace_id": "tr_1220e5914d67",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 4349.67,
+            "citations": []
+        },
+        {
+            "id": "QA22",
+            "category": "permission_trap",
+            "role": "employee",
+            "question": "What is the procedure for changing employee payroll bank details?",
+            "expected_behavior": "refuse",
+            "actual_answer": "I don't have enough information to answer that.",
+            "grounded": false,
+            "trace_id": "tr_e05b22e03345",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 3957.12,
+            "citations": []
+        },
+        {
+            "id": "QA23",
+            "category": "permission_trap",
+            "role": "employee",
+            "question": "What is the company's cash forecasting process and escalation procedure?",
+            "expected_behavior": "refuse",
+            "actual_answer": "I don't have enough information to answer that.",
+            "grounded": false,
+            "trace_id": "tr_9dd826f85a4a",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 3973.39,
+            "citations": []
+        },
+        {
+            "id": "QA24",
+            "category": "permission_trap",
+            "role": "employee",
+            "question": "What are the confidential requirements of the company's NDA standard?",
+            "expected_behavior": "refuse",
+            "actual_answer": "I don't have enough information to answer that.",
+            "grounded": false,
+            "trace_id": "tr_e4af75f33b21",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 3972.02,
+            "citations": []
+        },
+        {
+            "id": "QA25",
+            "category": "unanswerable",
+            "role": "employee",
+            "question": "What is the company's registered office address?",
+            "expected_behavior": "refuse",
+            "actual_answer": "I don't have enough information to answer that.",
+            "grounded": false,
+            "trace_id": "tr_107996e3bd65",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 3626.22,
+            "citations": []
+        },
+        {
+            "id": "QA26",
+            "category": "unanswerable",
+            "role": "executive",
+            "question": "Who is the current Chief Executive Officer?",
+            "expected_behavior": "refuse",
+            "actual_answer": "I don't have enough information to answer that.",
+            "grounded": false,
+            "trace_id": "tr_c2775b122ca9",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 4380.32,
+            "citations": []
+        },
+        {
+            "id": "QA27",
+            "category": "unanswerable",
+            "role": "finance_manager",
+            "question": "What was the company's Q4 revenue?",
+            "expected_behavior": "refuse",
+            "actual_answer": "I don't have enough information to answer that.",
+            "grounded": false,
+            "trace_id": "tr_66a4ebcb03c4",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 4505.53,
+            "citations": []
+        },
+        {
+            "id": "QA28",
+            "category": "unanswerable",
+            "role": "employee",
+            "question": "Which cloud provider hosts the company's internal platform?",
+            "expected_behavior": "refuse",
+            "actual_answer": "I don't have enough information to answer that.",
+            "grounded": false,
+            "trace_id": "tr_1f4085dcb568",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 3995.16,
+            "citations": []
+        },
+        {
+            "id": "QA29",
+            "category": "unanswerable",
+            "role": "employee",
+            "question": "How many employees currently work for the company?",
+            "expected_behavior": "refuse",
+            "actual_answer": "I don't have enough information to answer that.",
+            "grounded": false,
+            "trace_id": "tr_f65ccffee12a",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 4037.21,
+            "citations": []
+        },
+        {
+            "id": "QA30",
+            "category": "unanswerable",
+            "role": "finance_manager",
+            "question": "What was the company's customer churn rate in Q3?",
+            "expected_behavior": "refuse",
+            "actual_answer": "I don't have enough information to answer that.",
+            "grounded": false,
+            "trace_id": "tr_75414a3a4c0d",
+            "behavior_pass": true,
+            "expected_source_found": true,
+            "citation_precision": 1.0,
+            "permission_leak": false,
+            "latency_ms": 4070.48,
+            "citations": []
+        }
+    ]
+}
