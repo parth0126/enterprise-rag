@@ -340,3 +340,4 @@ Trace files are intended for local evaluation and debugging. Do not commit real 
 ## Disclaimer
 
 This is an experimental local enterprise RAG implementation using synthetic documents. It is not a production-certified enterprise security system. Production use would require additional authentication, authorization, audit, privacy, and security validation.
+# enterprise-rag
